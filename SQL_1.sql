@@ -5,7 +5,7 @@ SELECT COUNT(*) AS total_rows
 FROM messy_employee_dataset;
 
 UPDATE messy_employee_dataset
-SET Age = 'NA'
+SET Age = '0'
 WHERE Age = '';
 -- updates blank Age to NA
 
