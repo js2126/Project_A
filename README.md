@@ -2,7 +2,7 @@ Initially, I downloaded the dataset of messy_employee_dataset.csv and did SQL qu
 
 The summary report is below, the data visualisations linked to the report is attached on Project_A as figure 1 to 5. If you want to see full report with images then download "Employee report.docx".
 
-Employee report
+**Employee report**
 This report shows a summary of the employee data such as average age of current employees and average salary. 
 First, we will look at the average age of current employees which is 32 years old. As for average  of remote workers who are actively working for the company, it is 32 years old too. The same for not remote workers who are actively working for the company at 32 years old which means there is a even distribution of ages between remote and non-remote working. 
   
