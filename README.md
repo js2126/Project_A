@@ -2,6 +2,8 @@ Initially, I downloaded the dataset of messy_employee_dataset.csv and did SQL qu
 
 The summary report is below, the data visualisations linked to the report is attached on Project_A as figure 1 to 5. If you want to see full report with images then download "Employee report.docx".
 
+The figures used for the report below are attached as individual images figure 1.png to figure 5.png
+
 **Employee report**
 
 This report shows a summary of the employee data such as average age of current employees and average salary. 
